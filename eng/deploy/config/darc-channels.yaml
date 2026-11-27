@@ -1,0 +1,8 @@
+# darc-channels service settings
+darc_channels:
+  mq:
+    listener:
+      queue: DOTNET_ENG.DARC_CHANNELS.REQUEST
+      concurrency: 4
+  datasource:
+    url: jdbc:postgresql://dotnet-eng-db.dotnet-eng.svc.cluster.local:5432/dotnet_eng

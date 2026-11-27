@@ -1,0 +1,16 @@
+# Downstream and upstream integrations.
+integrations:
+  lkp_bisect:
+    service: lkp-bisect
+    namespace: kernel-ci
+    port: 8080
+  snapshot_api:
+    consumer:
+      topics:
+        - search-platform.snapshot-api.events.v1
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://dotnet-eng-db.dotnet-eng.svc.cluster.local:5432/dotnet_eng

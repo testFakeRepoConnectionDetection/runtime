@@ -1,0 +1,8 @@
+# symbol-uploader service settings
+symbol_uploader:
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+    producer:
+      topic: dotnet-eng.symbol-uploader.events.v1
+  datasource:
+    url: jdbc:postgresql://dotnet-eng-db.dotnet-eng.svc.cluster.local:5432/dotnet_eng

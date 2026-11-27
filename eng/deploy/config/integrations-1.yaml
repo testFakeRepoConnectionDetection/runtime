@@ -1,0 +1,19 @@
+# Downstream and upstream integrations.
+integrations:
+  prices_monitor:
+    target: sftp://xfer-ap.bank.internal/outbound/prices-monitor-apac/
+  jsc_stress_runs:
+    mq:
+      destination: SAFARI_CI.JSC_STRESS_RUNS.REQUEST
+  taskgraph_api:
+    service: taskgraph-api
+    namespace: telemetry
+    port: 8080
+  crash_uploader:
+    url: http://crash-uploader.devtools.svc.cluster.local:8080/api/v1/runs
+  kafka:
+    bootstrap: kafka-bootstrap.shared.bank.internal:9093
+  images:
+    registry: registry.platform.bank.internal
+datasource:
+  url: jdbc:postgresql://dotnet-eng-db.dotnet-eng.svc.cluster.local:5432/dotnet_eng

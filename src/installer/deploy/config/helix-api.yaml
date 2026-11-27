@@ -1,0 +1,7 @@
+# helix-api service settings
+helix_api:
+  inbound:
+    sftp: sftp://xfer-ap.bank.internal/inbound/helix-api
+    poll: 5m
+  datasource:
+    url: jdbc:postgresql://dotnet-eng-db.dotnet-eng.svc.cluster.local:5432/dotnet_eng
